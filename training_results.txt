@@ -1,0 +1,28 @@
+Smart Delivery Time Prediction — Training Results
+=================================================
+
+Dataset rows: 1,200
+Train/test split: 80% / 20%
+Random state: 42
+Split stratified by delayed label (same split used for both models).
+
+Linear Regression (delivery time)
+---------------------------------
+R²: 0.9188
+MAE: 3.94 minutes
+
+Random Forest Classifier (delay)
+--------------------------------
+Accuracy: 0.8417
+Precision: 0.8492
+Recall: 0.8492
+F1-score: 0.8492
+
+Confusion matrix
+----------------
+                 Predicted On-Time  Predicted Delayed
+Actual On-Time          95                  19
+Actual Delayed          19                  107
+
+Full machine-readable metrics: models/metrics.json
+Regenerate with: python train_models.py
